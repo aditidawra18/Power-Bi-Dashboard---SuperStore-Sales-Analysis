@@ -1,0 +1,24 @@
+# Power BI specific
+*.pbit
+*.pbix.backup
+*.pbix.tmp
+*.pbix.lock
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+~$*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python (optional if used for data prep)
+__pycache__/
+*.pyc
+.env
+
+# VSCode or editor settings
+.vscode/
+.idea/

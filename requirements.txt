@@ -1,0 +1,3 @@
+# Power BI Dashboard Requirements
+Microsoft Power BI Desktop >= 2.130
+Windows 10 or later
