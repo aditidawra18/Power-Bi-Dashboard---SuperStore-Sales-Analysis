@@ -60,17 +60,6 @@ Optional (for development):
 
 ---
 
-## 📁 Repository Structure
-
-```
-├── sales.pbix                 # Main Power BI dashboard file
-├── README.md                  # Project documentation
-├── requirements.txt            # Technical requirements
-├── .gitignore                 # Ignored files and folders
-└── LICENSE                    # License file
-```
-
----
 
 ## 🪜 How to Use
 
@@ -79,24 +68,6 @@ Optional (for development):
 3. Explore dashboards and interact with filters/slicers.  
 4. Publish to Power BI Service (optional).
 
----
 
-## 📜 License
 
-This project is licensed under the [MIT License](LICENSE).
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome.  
-If you’d like to enhance the dashboard or fix issues:
-1. Fork the repository  
-2. Create a new branch (`feature/your-feature`)  
-3. Commit changes and open a Pull Request  
-
----
-
-## 🧾 Author
-Developed and maintained by **[Your Name]**.  
-For inquiries or feedback, please open an issue on GitHub.
+## 🧾 Author Aditi Dawra
